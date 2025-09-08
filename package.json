@@ -1,0 +1,13 @@
+{
+  "name": "meu-bot",
+  "version": "1.0.0",
+  "description": "Bot Anti-Raid para Discord",
+  "main": "anti-raid.js",
+  "scripts": {
+    "start": "node anti-raid.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.0"
+  }
+}
